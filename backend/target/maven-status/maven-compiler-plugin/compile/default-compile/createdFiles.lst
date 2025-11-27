@@ -1,0 +1,13 @@
+com\hotel\entity\Booking.class
+com\hotel\controller\AuthController.class
+com\hotel\controller\ItemController.class
+com\hotel\repository\ItemRepository.class
+com\hotel\security\JwtFilter.class
+com\hotel\security\SecurityConfig.class
+com\hotel\BackendApplication.class
+com\hotel\model\User.class
+com\hotel\service\UserService.class
+com\hotel\entity\Room.class
+com\hotel\repository\UserRepository.class
+com\hotel\model\Item.class
+com\hotel\security\JwtUtil.class

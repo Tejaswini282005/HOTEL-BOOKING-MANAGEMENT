@@ -1,0 +1,1 @@
+Instructions: mvn clean package then run jar or use Dockerfile.
